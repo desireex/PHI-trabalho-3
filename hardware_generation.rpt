@@ -1,0 +1,267 @@
+Info: Starting: Create simulation model
+Info: qsys-generate C:\Users\desir\PHI\trabalho_3\hardware.qsys --simulation=VHDL --allow-mixed-language-simulation --output-directory=C:\Users\desir\PHI\trabalho_3\simulation --family="Cyclone V" --part=5CEBA2F17A7
+Progress: Loading trabalho_3/hardware.qsys
+Progress: Reading input file
+Progress: Adding adc_0 [altera_up_avalon_adc 18.0]
+Progress: Parameterizing module adc_0
+Progress: Adding clk_0 [clock_source 23.1]
+Progress: Parameterizing module clk_0
+Progress: Adding jtag_uart_0 [altera_avalon_jtag_uart 23.1]
+Progress: Parameterizing module jtag_uart_0
+Progress: Adding nios2_gen2_0 [altera_nios2_gen2 23.1]
+Progress: Parameterizing module nios2_gen2_0
+Progress: Adding onchip_memory2_0 [altera_avalon_onchip_memory2 23.1]
+Progress: Parameterizing module onchip_memory2_0
+Progress: Adding pio_0 [altera_avalon_pio 23.1]
+Progress: Parameterizing module pio_0
+Progress: Adding spislave_0 [spislave 23.1]
+Progress: Parameterizing module spislave_0
+Progress: Adding sysid_qsys_0 [altera_avalon_sysid_qsys 23.1]
+Progress: Parameterizing module sysid_qsys_0
+Progress: Adding timer_0 [altera_avalon_timer 23.1]
+Progress: Parameterizing module timer_0
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: hardware.jtag_uart_0: JTAG UART IP input clock need to be at least double (2x) the operating frequency of JTAG TCK on board
+Warning: hardware.nios2_gen2_0: Nios II cores are not recommended for new projects and are subject to removal in a future release. Nios V cores are the recommended replacement as applicable.
+Info: hardware.sysid_qsys_0: System ID is not assigned automatically. Edit the System ID parameter to provide a unique ID
+Info: hardware.sysid_qsys_0: Time stamp will be automatically updated when this component is generated.
+Warning: hardware.spislave_0.avalon_streaming_source: spislave_0.avalon_streaming_source must be connected to an Avalon-ST sink
+Warning: hardware.spislave_0.avalon_streaming_sink: spislave_0.avalon_streaming_sink must be connected to an Avalon-ST source
+Info: hardware: Generating hardware "hardware" for SIM_VHDL
+Info: adc_0: Starting Generation of ADC Controller for DE-series Board
+Info: adc_0: C:/intelfpga_lite/23.1std/ip/altera/university_program/input_output/altera_up_avalon_adc/hdl/altera_up_avalon_adv_adc.v C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0006_sopcgen/hardware_adc_0.v
+Warning: adc_0: No files generated for fileset SIM_VHDL
+Info: adc_0: "hardware" instantiated altera_up_avalon_adc "adc_0"
+Info: jtag_uart_0: Starting RTL generation for module 'hardware_jtag_uart_0'
+Info: jtag_uart_0:   Generation command is [exec C:/intelfpga_lite/23.1std/quartus/bin64/perl/bin/perl.exe -I C:/intelfpga_lite/23.1std/quartus/bin64/perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_jtag_uart -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_jtag_uart/generate_rtl.pl --name=hardware_jtag_uart_0 --dir=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0009_jtag_uart_0_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --vhdl --config=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0009_jtag_uart_0_gen//hardware_jtag_uart_0_component_configuration.pl  --do_build_sim=1    --sim_dir=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0009_jtag_uart_0_gen/  ]
+Info: jtag_uart_0: Done RTL generation for module 'hardware_jtag_uart_0'
+Info: jtag_uart_0: "hardware" instantiated altera_avalon_jtag_uart "jtag_uart_0"
+Info: nios2_gen2_0: "hardware" instantiated altera_nios2_gen2 "nios2_gen2_0"
+Info: onchip_memory2_0: Starting RTL generation for module 'hardware_onchip_memory2_0'
+Info: onchip_memory2_0:   Generation command is [exec C:/intelfpga_lite/23.1std/quartus/bin64/perl/bin/perl.exe -I C:/intelfpga_lite/23.1std/quartus/bin64/perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2 -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2/generate_rtl.pl --name=hardware_onchip_memory2_0 --dir=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0010_onchip_memory2_0_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --vhdl --config=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0010_onchip_memory2_0_gen//hardware_onchip_memory2_0_component_configuration.pl  --do_build_sim=1    --sim_dir=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0010_onchip_memory2_0_gen/  ]
+Info: onchip_memory2_0: Done RTL generation for module 'hardware_onchip_memory2_0'
+Info: onchip_memory2_0: "hardware" instantiated altera_avalon_onchip_memory2 "onchip_memory2_0"
+Info: pio_0: Starting RTL generation for module 'hardware_pio_0'
+Info: pio_0:   Generation command is [exec C:/intelfpga_lite/23.1std/quartus/bin64/perl/bin/perl.exe -I C:/intelfpga_lite/23.1std/quartus/bin64/perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio/generate_rtl.pl --name=hardware_pio_0 --dir=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0011_pio_0_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --vhdl --config=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0011_pio_0_gen//hardware_pio_0_component_configuration.pl  --do_build_sim=1    --sim_dir=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0011_pio_0_gen/  ]
+Info: pio_0: Done RTL generation for module 'hardware_pio_0'
+Info: pio_0: "hardware" instantiated altera_avalon_pio "pio_0"
+Info: spislave_0: "hardware" instantiated spislave "spislave_0"
+Info: sysid_qsys_0: "hardware" instantiated altera_avalon_sysid_qsys "sysid_qsys_0"
+Info: timer_0: Starting RTL generation for module 'hardware_timer_0'
+Info: timer_0:   Generation command is [exec C:/intelFPGA_lite/23.1std/quartus/bin64//perl/bin/perl.exe -I C:/intelFPGA_lite/23.1std/quartus/bin64//perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_timer -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_timer/generate_rtl.pl --name=hardware_timer_0 --dir=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0014_timer_0_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --vhdl --config=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0014_timer_0_gen//hardware_timer_0_component_configuration.pl  --do_build_sim=1    --sim_dir=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0014_timer_0_gen/  ]
+Info: timer_0: Done RTL generation for module 'hardware_timer_0'
+Info: timer_0: "hardware" instantiated altera_avalon_timer "timer_0"
+Info: avalon_st_adapter: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_001: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_002: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_003: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_004: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_005: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_006: Inserting error_adapter: error_adapter_0
+Info: mm_interconnect_0: "hardware" instantiated altera_mm_interconnect "mm_interconnect_0"
+Info: irq_mapper: "hardware" instantiated altera_irq_mapper "irq_mapper"
+Info: rst_controller: "hardware" instantiated altera_reset_controller "rst_controller"
+Info: cpu: Starting RTL generation for module 'hardware_nios2_gen2_0_cpu'
+Info: cpu:   Generation command is [exec C:/intelFPGA_lite/23.1std/quartus/bin64//perl/bin/perl.exe -I C:/intelFPGA_lite/23.1std/quartus/bin64//perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/cpu_lib -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/nios_lib -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2 -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2 -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/generate_rtl.pl --name=hardware_nios2_gen2_0_cpu --dir=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0017_cpu_gen/ --quartus_bindir=C:/intelFPGA_lite/23.1std/quartus/bin64/ --verilog --config=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0017_cpu_gen//hardware_nios2_gen2_0_cpu_processor_configuration.pl  --do_build_sim=1    --sim_dir=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0017_cpu_gen/  ]
+Info: cpu: # 2026.01.17 21:22:48 (*) Starting Nios II generation
+Info: cpu: # 2026.01.17 21:22:48 (*)   Elaborating CPU configuration settings
+Info: cpu: # 2026.01.17 21:22:49 (*)   Creating all objects for CPU
+Info: cpu: # 2026.01.17 21:22:49 (*)     Testbench
+Info: cpu: # 2026.01.17 21:22:49 (*)     Instruction decoding
+Info: cpu: # 2026.01.17 21:22:49 (*)       Instruction fields
+Info: cpu: # 2026.01.17 21:22:49 (*)       Instruction decodes
+Info: cpu: # 2026.01.17 21:22:49 (*)       Signals for RTL simulation waveforms
+Info: cpu: # 2026.01.17 21:22:49 (*)       Instruction controls
+Info: cpu: # 2026.01.17 21:22:49 (*)     Pipeline frontend
+Info: cpu: # 2026.01.17 21:22:49 (*)     Pipeline backend
+Info: cpu: # 2026.01.17 21:22:51 (*)   Creating 'C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0017_cpu_gen//hardware_nios2_gen2_0_cpu_nios2_waves.do'
+Info: cpu: # 2026.01.17 21:22:51 (*)   Generating RTL from CPU objects
+Info: cpu: # 2026.01.17 21:22:51 (*)   Creating plain-text RTL
+Info: cpu: # 2026.01.17 21:22:52 (*) Done Nios II generation
+Info: cpu: Done RTL generation for module 'hardware_nios2_gen2_0_cpu'
+Info: cpu: "nios2_gen2_0" instantiated altera_nios2_gen2_unit "cpu"
+Info: nios2_gen2_0_data_master_translator: "mm_interconnect_0" instantiated altera_merlin_master_translator "nios2_gen2_0_data_master_translator"
+Info: adc_0_adc_slave_translator: "mm_interconnect_0" instantiated altera_merlin_slave_translator "adc_0_adc_slave_translator"
+Info: nios2_gen2_0_data_master_agent: "mm_interconnect_0" instantiated altera_merlin_master_agent "nios2_gen2_0_data_master_agent"
+Info: adc_0_adc_slave_agent: "mm_interconnect_0" instantiated altera_merlin_slave_agent "adc_0_adc_slave_agent"
+Info: adc_0_adc_slave_agent_rsp_fifo: "mm_interconnect_0" instantiated altera_avalon_sc_fifo "adc_0_adc_slave_agent_rsp_fifo"
+Info: router: "mm_interconnect_0" instantiated altera_merlin_router "router"
+Info: router_001: "mm_interconnect_0" instantiated altera_merlin_router "router_001"
+Info: router_002: "mm_interconnect_0" instantiated altera_merlin_router "router_002"
+Info: router_005: "mm_interconnect_0" instantiated altera_merlin_router "router_005"
+Info: nios2_gen2_0_data_master_limiter: "mm_interconnect_0" instantiated altera_merlin_traffic_limiter "nios2_gen2_0_data_master_limiter"
+Info: Reusing file C:/Users/desir/PHI/trabalho_3/simulation/submodules/altera_avalon_sc_fifo.v
+Info: cmd_demux: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "cmd_demux"
+Info: cmd_demux_001: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "cmd_demux_001"
+Info: cmd_mux: "mm_interconnect_0" instantiated altera_merlin_multiplexer "cmd_mux"
+Info: cmd_mux_003: "mm_interconnect_0" instantiated altera_merlin_multiplexer "cmd_mux_003"
+Info: Reusing file C:/Users/desir/PHI/trabalho_3/simulation/submodules/altera_merlin_arbitrator.sv
+Info: rsp_demux: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "rsp_demux"
+Info: rsp_demux_003: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "rsp_demux_003"
+Info: rsp_mux: "mm_interconnect_0" instantiated altera_merlin_multiplexer "rsp_mux"
+Info: Reusing file C:/Users/desir/PHI/trabalho_3/simulation/submodules/altera_merlin_arbitrator.sv
+Info: rsp_mux_001: "mm_interconnect_0" instantiated altera_merlin_multiplexer "rsp_mux_001"
+Info: Reusing file C:/Users/desir/PHI/trabalho_3/simulation/submodules/altera_merlin_arbitrator.sv
+Info: avalon_st_adapter: "mm_interconnect_0" instantiated altera_avalon_st_adapter "avalon_st_adapter"
+Info: error_adapter_0: "avalon_st_adapter" instantiated error_adapter "error_adapter_0"
+Info: hardware: Done "hardware" with 33 modules, 68 files
+Info: qsys-generate succeeded.
+Info: Finished: Create simulation model
+Info: Starting: Create Modelsim Project.
+Info: sim-script-gen --spd=C:\Users\desir\PHI\trabalho_3\hardware.spd --output-directory=C:/Users/desir/PHI/trabalho_3/simulation/ --use-relative-paths=true
+Info: Doing: ip-make-simscript --spd=C:\Users\desir\PHI\trabalho_3\hardware.spd --output-directory=C:/Users/desir/PHI/trabalho_3/simulation/ --use-relative-paths=true
+Info: Generating the following file(s) for RIVIERA simulator in C:/Users/desir/PHI/trabalho_3/simulation/ directory:
+Info: 	aldec/rivierapro_setup.tcl
+Info: Generating the following file(s) for MODELSIM simulator in C:/Users/desir/PHI/trabalho_3/simulation/ directory:
+Info: 	mentor/msim_setup.tcl
+Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/desir/PHI/trabalho_3/simulation/.
+Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info: Finished: Create Modelsim Project.
+Info: Starting: Create block symbol file (.bsf)
+Info: qsys-generate C:\Users\desir\PHI\trabalho_3\hardware.qsys --block-symbol-file --output-directory=C:\Users\desir\PHI\trabalho_3 --family="Cyclone V" --part=5CEBA2F17A7
+Progress: Loading trabalho_3/hardware.qsys
+Progress: Reading input file
+Progress: Adding adc_0 [altera_up_avalon_adc 18.0]
+Progress: Parameterizing module adc_0
+Progress: Adding clk_0 [clock_source 23.1]
+Progress: Parameterizing module clk_0
+Progress: Adding jtag_uart_0 [altera_avalon_jtag_uart 23.1]
+Progress: Parameterizing module jtag_uart_0
+Progress: Adding nios2_gen2_0 [altera_nios2_gen2 23.1]
+Progress: Parameterizing module nios2_gen2_0
+Progress: Adding onchip_memory2_0 [altera_avalon_onchip_memory2 23.1]
+Progress: Parameterizing module onchip_memory2_0
+Progress: Adding pio_0 [altera_avalon_pio 23.1]
+Progress: Parameterizing module pio_0
+Progress: Adding spislave_0 [spislave 23.1]
+Progress: Parameterizing module spislave_0
+Progress: Adding sysid_qsys_0 [altera_avalon_sysid_qsys 23.1]
+Progress: Parameterizing module sysid_qsys_0
+Progress: Adding timer_0 [altera_avalon_timer 23.1]
+Progress: Parameterizing module timer_0
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: hardware.jtag_uart_0: JTAG UART IP input clock need to be at least double (2x) the operating frequency of JTAG TCK on board
+Warning: hardware.nios2_gen2_0: Nios II cores are not recommended for new projects and are subject to removal in a future release. Nios V cores are the recommended replacement as applicable.
+Info: hardware.sysid_qsys_0: System ID is not assigned automatically. Edit the System ID parameter to provide a unique ID
+Info: hardware.sysid_qsys_0: Time stamp will be automatically updated when this component is generated.
+Warning: hardware.spislave_0.avalon_streaming_source: spislave_0.avalon_streaming_source must be connected to an Avalon-ST sink
+Warning: hardware.spislave_0.avalon_streaming_sink: spislave_0.avalon_streaming_sink must be connected to an Avalon-ST source
+Info: qsys-generate succeeded.
+Info: Finished: Create block symbol file (.bsf)
+Info: 
+Info: Starting: Create HDL design files for synthesis
+Info: qsys-generate C:\Users\desir\PHI\trabalho_3\hardware.qsys --synthesis=VHDL --output-directory=C:\Users\desir\PHI\trabalho_3\synthesis --family="Cyclone V" --part=5CEBA2F17A7
+Progress: Loading trabalho_3/hardware.qsys
+Progress: Reading input file
+Progress: Adding adc_0 [altera_up_avalon_adc 18.0]
+Progress: Parameterizing module adc_0
+Progress: Adding clk_0 [clock_source 23.1]
+Progress: Parameterizing module clk_0
+Progress: Adding jtag_uart_0 [altera_avalon_jtag_uart 23.1]
+Progress: Parameterizing module jtag_uart_0
+Progress: Adding nios2_gen2_0 [altera_nios2_gen2 23.1]
+Progress: Parameterizing module nios2_gen2_0
+Progress: Adding onchip_memory2_0 [altera_avalon_onchip_memory2 23.1]
+Progress: Parameterizing module onchip_memory2_0
+Progress: Adding pio_0 [altera_avalon_pio 23.1]
+Progress: Parameterizing module pio_0
+Progress: Adding spislave_0 [spislave 23.1]
+Progress: Parameterizing module spislave_0
+Progress: Adding sysid_qsys_0 [altera_avalon_sysid_qsys 23.1]
+Progress: Parameterizing module sysid_qsys_0
+Progress: Adding timer_0 [altera_avalon_timer 23.1]
+Progress: Parameterizing module timer_0
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: hardware.jtag_uart_0: JTAG UART IP input clock need to be at least double (2x) the operating frequency of JTAG TCK on board
+Warning: hardware.nios2_gen2_0: Nios II cores are not recommended for new projects and are subject to removal in a future release. Nios V cores are the recommended replacement as applicable.
+Info: hardware.sysid_qsys_0: System ID is not assigned automatically. Edit the System ID parameter to provide a unique ID
+Info: hardware.sysid_qsys_0: Time stamp will be automatically updated when this component is generated.
+Warning: hardware.spislave_0.avalon_streaming_source: spislave_0.avalon_streaming_source must be connected to an Avalon-ST sink
+Warning: hardware.spislave_0.avalon_streaming_sink: spislave_0.avalon_streaming_sink must be connected to an Avalon-ST source
+Info: hardware: Generating hardware "hardware" for QUARTUS_SYNTH
+Info: adc_0: Starting Generation of ADC Controller for DE-series Board
+Info: adc_0: C:/intelfpga_lite/23.1std/ip/altera/university_program/input_output/altera_up_avalon_adc/hdl/altera_up_avalon_adv_adc.v C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0038_sopcgen/hardware_adc_0.v
+Info: adc_0: "hardware" instantiated altera_up_avalon_adc "adc_0"
+Info: jtag_uart_0: Starting RTL generation for module 'hardware_jtag_uart_0'
+Info: jtag_uart_0:   Generation command is [exec C:/intelfpga_lite/23.1std/quartus/bin64/perl/bin/perl.exe -I C:/intelfpga_lite/23.1std/quartus/bin64/perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_jtag_uart -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_jtag_uart/generate_rtl.pl --name=hardware_jtag_uart_0 --dir=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0041_jtag_uart_0_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0041_jtag_uart_0_gen//hardware_jtag_uart_0_component_configuration.pl  --do_build_sim=0  ]
+Info: jtag_uart_0: Done RTL generation for module 'hardware_jtag_uart_0'
+Info: jtag_uart_0: "hardware" instantiated altera_avalon_jtag_uart "jtag_uart_0"
+Info: nios2_gen2_0: "hardware" instantiated altera_nios2_gen2 "nios2_gen2_0"
+Info: onchip_memory2_0: Starting RTL generation for module 'hardware_onchip_memory2_0'
+Info: onchip_memory2_0:   Generation command is [exec C:/intelfpga_lite/23.1std/quartus/bin64/perl/bin/perl.exe -I C:/intelfpga_lite/23.1std/quartus/bin64/perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2 -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2/generate_rtl.pl --name=hardware_onchip_memory2_0 --dir=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0042_onchip_memory2_0_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0042_onchip_memory2_0_gen//hardware_onchip_memory2_0_component_configuration.pl  --do_build_sim=0  ]
+Info: onchip_memory2_0: Done RTL generation for module 'hardware_onchip_memory2_0'
+Info: onchip_memory2_0: "hardware" instantiated altera_avalon_onchip_memory2 "onchip_memory2_0"
+Info: pio_0: Starting RTL generation for module 'hardware_pio_0'
+Info: pio_0:   Generation command is [exec C:/intelfpga_lite/23.1std/quartus/bin64/perl/bin/perl.exe -I C:/intelfpga_lite/23.1std/quartus/bin64/perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio/generate_rtl.pl --name=hardware_pio_0 --dir=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0043_pio_0_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0043_pio_0_gen//hardware_pio_0_component_configuration.pl  --do_build_sim=0  ]
+Info: pio_0: Done RTL generation for module 'hardware_pio_0'
+Info: pio_0: "hardware" instantiated altera_avalon_pio "pio_0"
+Info: spislave_0: "hardware" instantiated spislave "spislave_0"
+Info: sysid_qsys_0: "hardware" instantiated altera_avalon_sysid_qsys "sysid_qsys_0"
+Info: timer_0: Starting RTL generation for module 'hardware_timer_0'
+Info: timer_0:   Generation command is [exec C:/intelFPGA_lite/23.1std/quartus/bin64//perl/bin/perl.exe -I C:/intelFPGA_lite/23.1std/quartus/bin64//perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_timer -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_timer/generate_rtl.pl --name=hardware_timer_0 --dir=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0045_timer_0_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0045_timer_0_gen//hardware_timer_0_component_configuration.pl  --do_build_sim=0  ]
+Info: timer_0: Done RTL generation for module 'hardware_timer_0'
+Info: timer_0: "hardware" instantiated altera_avalon_timer "timer_0"
+Info: avalon_st_adapter: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_001: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_002: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_003: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_004: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_005: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_006: Inserting error_adapter: error_adapter_0
+Info: mm_interconnect_0: "hardware" instantiated altera_mm_interconnect "mm_interconnect_0"
+Info: irq_mapper: "hardware" instantiated altera_irq_mapper "irq_mapper"
+Info: rst_controller: "hardware" instantiated altera_reset_controller "rst_controller"
+Info: cpu: Starting RTL generation for module 'hardware_nios2_gen2_0_cpu'
+Info: cpu:   Generation command is [exec C:/intelFPGA_lite/23.1std/quartus/bin64//perl/bin/perl.exe -I C:/intelFPGA_lite/23.1std/quartus/bin64//perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/cpu_lib -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/nios_lib -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2 -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2 -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/generate_rtl.pl --name=hardware_nios2_gen2_0_cpu --dir=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0048_cpu_gen/ --quartus_bindir=C:/intelFPGA_lite/23.1std/quartus/bin64/ --verilog --config=C:/Users/desir/AppData/Local/Temp/alt0470_3385943366135147232.dir/0048_cpu_gen//hardware_nios2_gen2_0_cpu_processor_configuration.pl  --do_build_sim=0  ]
+Info: cpu: # 2026.01.17 21:23:34 (*) Starting Nios II generation
+Info: cpu: # 2026.01.17 21:23:34 (*)   Elaborating CPU configuration settings
+Info: cpu: # 2026.01.17 21:23:35 (*)   Creating all objects for CPU
+Info: cpu: # 2026.01.17 21:23:35 (*)     Testbench
+Info: cpu: # 2026.01.17 21:23:35 (*)     Instruction decoding
+Info: cpu: # 2026.01.17 21:23:35 (*)       Instruction fields
+Info: cpu: # 2026.01.17 21:23:35 (*)       Instruction decodes
+Info: cpu: # 2026.01.17 21:23:35 (*)       Signals for RTL simulation waveforms
+Info: cpu: # 2026.01.17 21:23:35 (*)       Instruction controls
+Info: cpu: # 2026.01.17 21:23:35 (*)     Pipeline frontend
+Info: cpu: # 2026.01.17 21:23:35 (*)     Pipeline backend
+Info: cpu: # 2026.01.17 21:23:36 (*)   Generating RTL from CPU objects
+Info: cpu: # 2026.01.17 21:23:36 (*)   Creating plain-text RTL
+Info: cpu: # 2026.01.17 21:23:37 (*) Done Nios II generation
+Info: cpu: Done RTL generation for module 'hardware_nios2_gen2_0_cpu'
+Info: cpu: "nios2_gen2_0" instantiated altera_nios2_gen2_unit "cpu"
+Info: nios2_gen2_0_data_master_translator: "mm_interconnect_0" instantiated altera_merlin_master_translator "nios2_gen2_0_data_master_translator"
+Info: adc_0_adc_slave_translator: "mm_interconnect_0" instantiated altera_merlin_slave_translator "adc_0_adc_slave_translator"
+Info: nios2_gen2_0_data_master_agent: "mm_interconnect_0" instantiated altera_merlin_master_agent "nios2_gen2_0_data_master_agent"
+Info: adc_0_adc_slave_agent: "mm_interconnect_0" instantiated altera_merlin_slave_agent "adc_0_adc_slave_agent"
+Info: adc_0_adc_slave_agent_rsp_fifo: "mm_interconnect_0" instantiated altera_avalon_sc_fifo "adc_0_adc_slave_agent_rsp_fifo"
+Info: router: "mm_interconnect_0" instantiated altera_merlin_router "router"
+Info: router_001: "mm_interconnect_0" instantiated altera_merlin_router "router_001"
+Info: router_002: "mm_interconnect_0" instantiated altera_merlin_router "router_002"
+Info: router_005: "mm_interconnect_0" instantiated altera_merlin_router "router_005"
+Info: nios2_gen2_0_data_master_limiter: "mm_interconnect_0" instantiated altera_merlin_traffic_limiter "nios2_gen2_0_data_master_limiter"
+Info: Reusing file C:/Users/desir/PHI/trabalho_3/synthesis/submodules/altera_avalon_sc_fifo.v
+Info: cmd_demux: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "cmd_demux"
+Info: cmd_demux_001: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "cmd_demux_001"
+Info: cmd_mux: "mm_interconnect_0" instantiated altera_merlin_multiplexer "cmd_mux"
+Info: cmd_mux_003: "mm_interconnect_0" instantiated altera_merlin_multiplexer "cmd_mux_003"
+Info: Reusing file C:/Users/desir/PHI/trabalho_3/synthesis/submodules/altera_merlin_arbitrator.sv
+Info: rsp_demux: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "rsp_demux"
+Info: rsp_demux_003: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "rsp_demux_003"
+Info: rsp_mux: "mm_interconnect_0" instantiated altera_merlin_multiplexer "rsp_mux"
+Info: Reusing file C:/Users/desir/PHI/trabalho_3/synthesis/submodules/altera_merlin_arbitrator.sv
+Info: rsp_mux_001: "mm_interconnect_0" instantiated altera_merlin_multiplexer "rsp_mux_001"
+Info: Reusing file C:/Users/desir/PHI/trabalho_3/synthesis/submodules/altera_merlin_arbitrator.sv
+Info: avalon_st_adapter: "mm_interconnect_0" instantiated altera_avalon_st_adapter "avalon_st_adapter"
+Info: error_adapter_0: "avalon_st_adapter" instantiated error_adapter "error_adapter_0"
+Info: hardware: Done "hardware" with 33 modules, 57 files
+Info: qsys-generate succeeded.
+Info: Finished: Create HDL design files for synthesis

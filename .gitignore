@@ -1,0 +1,29 @@
+############################################
+# Platform Designer / Qsys (system: hardware)
+############################################
+
+# Fonte do sistema (MANTER versionado)
+!hardware.qsys
+
+# Pasta gerada pelo "Generate HDL"
+#/hardware/        # (deixe descomentado pra ignorar a pasta gerada)
+hardware/
+
+# Arquivos gerados na raiz (dependendo da versão/config)
+hardware.qip
+hardware.csv
+hardware.html
+hardware_generation.log
+
+# Stubs/instanciação gerados
+hardware_inst.*
+hardware_bb.*
+
+# (RECOMENDADO manter versionado para o software/BSP)
+!hardware.sopcinfo
+
+# Variações possíveis (caso apareçam)
+hardware*.qip
+hardware*_inst.*
+hardware*_bb.*
+!hardware*.sopcinfo
