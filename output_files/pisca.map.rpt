@@ -1,0 +1,577 @@
+Analysis & Synthesis report for pisca
+Sun Jan 18 21:56:04 2026
+Quartus Prime Version 23.1std.0 Build 991 11/28/2023 SC Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Synthesis Summary
+  3. Analysis & Synthesis Settings
+  4. Parallel Compilation
+  5. Analysis & Synthesis Source Files Read
+  6. Analysis & Synthesis Resource Usage Summary
+  7. Analysis & Synthesis Resource Utilization by Entity
+  8. General Register Statistics
+  9. Post-Synthesis Netlist Statistics for Top Partition
+ 10. Elapsed Time Per Partition
+ 11. Analysis & Synthesis Messages
+ 12. Analysis & Synthesis Suppressed Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2023  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.
+
+
+
++----------------------------------------------------------------------------------+
+; Analysis & Synthesis Summary                                                     ;
++---------------------------------+------------------------------------------------+
+; Analysis & Synthesis Status     ; Successful - Sun Jan 18 21:56:03 2026          ;
+; Quartus Prime Version           ; 23.1std.0 Build 991 11/28/2023 SC Lite Edition ;
+; Revision Name                   ; pisca                                          ;
+; Top-level Entity Name           ; de0_nano_soc_baseline                          ;
+; Family                          ; Cyclone V                                      ;
+; Logic utilization (in ALMs)     ; N/A                                            ;
+; Total registers                 ; 0                                              ;
+; Total pins                      ; 17                                             ;
+; Total virtual pins              ; 0                                              ;
+; Total block memory bits         ; 0                                              ;
+; Total DSP Blocks                ; 0                                              ;
+; Total HSSI RX PCSs              ; 0                                              ;
+; Total HSSI PMA RX Deserializers ; 0                                              ;
+; Total HSSI TX PCSs              ; 0                                              ;
+; Total HSSI PMA TX Serializers   ; 0                                              ;
+; Total PLLs                      ; 0                                              ;
+; Total DLLs                      ; 0                                              ;
++---------------------------------+------------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Settings                                                                                                ;
++---------------------------------------------------------------------------------+-----------------------+--------------------+
+; Option                                                                          ; Setting               ; Default Value      ;
++---------------------------------------------------------------------------------+-----------------------+--------------------+
+; Device                                                                          ; 5CSEMA4U23C6          ;                    ;
+; Top-level entity name                                                           ; de0_nano_soc_baseline ; pisca              ;
+; Family name                                                                     ; Cyclone V             ; Cyclone V          ;
+; Use smart compilation                                                           ; Off                   ; Off                ;
+; Enable parallel Assembler and Timing Analyzer during compilation                ; On                    ; On                 ;
+; Enable compact report table                                                     ; Off                   ; Off                ;
+; Restructure Multiplexers                                                        ; Auto                  ; Auto               ;
+; MLAB Add Timing Constraints For Mixed-Port Feed-Through Mode Setting Don't Care ; Off                   ; Off                ;
+; Create Debugging Nodes for IP Cores                                             ; Off                   ; Off                ;
+; Preserve fewer node names                                                       ; On                    ; On                 ;
+; Intel FPGA IP Evaluation Mode                                                   ; Enable                ; Enable             ;
+; Verilog Version                                                                 ; Verilog_2001          ; Verilog_2001       ;
+; VHDL Version                                                                    ; VHDL_1993             ; VHDL_1993          ;
+; State Machine Processing                                                        ; Auto                  ; Auto               ;
+; Safe State Machine                                                              ; Off                   ; Off                ;
+; Extract Verilog State Machines                                                  ; On                    ; On                 ;
+; Extract VHDL State Machines                                                     ; On                    ; On                 ;
+; Ignore Verilog initial constructs                                               ; Off                   ; Off                ;
+; Iteration limit for constant Verilog loops                                      ; 5000                  ; 5000               ;
+; Iteration limit for non-constant Verilog loops                                  ; 250                   ; 250                ;
+; Add Pass-Through Logic to Inferred RAMs                                         ; On                    ; On                 ;
+; Infer RAMs from Raw Logic                                                       ; On                    ; On                 ;
+; Parallel Synthesis                                                              ; On                    ; On                 ;
+; DSP Block Balancing                                                             ; Auto                  ; Auto               ;
+; NOT Gate Push-Back                                                              ; On                    ; On                 ;
+; Power-Up Don't Care                                                             ; On                    ; On                 ;
+; Remove Redundant Logic Cells                                                    ; Off                   ; Off                ;
+; Remove Duplicate Registers                                                      ; On                    ; On                 ;
+; Ignore CARRY Buffers                                                            ; Off                   ; Off                ;
+; Ignore CASCADE Buffers                                                          ; Off                   ; Off                ;
+; Ignore GLOBAL Buffers                                                           ; Off                   ; Off                ;
+; Ignore ROW GLOBAL Buffers                                                       ; Off                   ; Off                ;
+; Ignore LCELL Buffers                                                            ; Off                   ; Off                ;
+; Ignore SOFT Buffers                                                             ; On                    ; On                 ;
+; Limit AHDL Integers to 32 Bits                                                  ; Off                   ; Off                ;
+; Optimization Technique                                                          ; Balanced              ; Balanced           ;
+; Carry Chain Length                                                              ; 70                    ; 70                 ;
+; Auto Carry Chains                                                               ; On                    ; On                 ;
+; Auto Open-Drain Pins                                                            ; On                    ; On                 ;
+; Perform WYSIWYG Primitive Resynthesis                                           ; Off                   ; Off                ;
+; Auto ROM Replacement                                                            ; On                    ; On                 ;
+; Auto RAM Replacement                                                            ; On                    ; On                 ;
+; Auto DSP Block Replacement                                                      ; On                    ; On                 ;
+; Auto Shift Register Replacement                                                 ; Auto                  ; Auto               ;
+; Allow Shift Register Merging across Hierarchies                                 ; Auto                  ; Auto               ;
+; Auto Clock Enable Replacement                                                   ; On                    ; On                 ;
+; Strict RAM Replacement                                                          ; Off                   ; Off                ;
+; Allow Synchronous Control Signals                                               ; On                    ; On                 ;
+; Force Use of Synchronous Clear Signals                                          ; Off                   ; Off                ;
+; Auto Resource Sharing                                                           ; Off                   ; Off                ;
+; Allow Any RAM Size For Recognition                                              ; Off                   ; Off                ;
+; Allow Any ROM Size For Recognition                                              ; Off                   ; Off                ;
+; Allow Any Shift Register Size For Recognition                                   ; Off                   ; Off                ;
+; Use LogicLock Constraints during Resource Balancing                             ; On                    ; On                 ;
+; Ignore translate_off and synthesis_off directives                               ; Off                   ; Off                ;
+; Timing-Driven Synthesis                                                         ; On                    ; On                 ;
+; Report Parameter Settings                                                       ; On                    ; On                 ;
+; Report Source Assignments                                                       ; On                    ; On                 ;
+; Report Connectivity Checks                                                      ; On                    ; On                 ;
+; Ignore Maximum Fan-Out Assignments                                              ; Off                   ; Off                ;
+; Synchronization Register Chain Length                                           ; 3                     ; 3                  ;
+; Power Optimization During Synthesis                                             ; Normal compilation    ; Normal compilation ;
+; HDL message level                                                               ; Level2                ; Level2             ;
+; Suppress Register Optimization Related Messages                                 ; Off                   ; Off                ;
+; Number of Removed Registers Reported in Synthesis Report                        ; 5000                  ; 5000               ;
+; Number of Swept Nodes Reported in Synthesis Report                              ; 5000                  ; 5000               ;
+; Number of Inverted Registers Reported in Synthesis Report                       ; 100                   ; 100                ;
+; Clock MUX Protection                                                            ; On                    ; On                 ;
+; Auto Gated Clock Conversion                                                     ; Off                   ; Off                ;
+; Block Design Naming                                                             ; Auto                  ; Auto               ;
+; SDC constraint protection                                                       ; Off                   ; Off                ;
+; Synthesis Effort                                                                ; Auto                  ; Auto               ;
+; Shift Register Replacement - Allow Asynchronous Clear Signal                    ; On                    ; On                 ;
+; Pre-Mapping Resynthesis Optimization                                            ; Off                   ; Off                ;
+; Analysis & Synthesis Message Level                                              ; Medium                ; Medium             ;
+; Disable Register Merging Across Hierarchies                                     ; Auto                  ; Auto               ;
+; Resource Aware Inference For Block RAM                                          ; On                    ; On                 ;
+; Automatic Parallel Synthesis                                                    ; On                    ; On                 ;
+; Partial Reconfiguration Bitstream ID                                            ; Off                   ; Off                ;
++---------------------------------------------------------------------------------+-----------------------+--------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 12          ;
+; Maximum allowed            ; 8           ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 1           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
++----------------------------+-------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                            ;
++----------------------------------+-----------------+------------------------+-------------------------------------------+---------+
+; File Name with User-Entered Path ; Used in Netlist ; File Type              ; File Name with Absolute Path              ; Library ;
++----------------------------------+-----------------+------------------------+-------------------------------------------+---------+
+; de0_nano_soc_baseline.v          ; yes             ; User Verilog HDL File  ; C:/PHI-trabalho-3/de0_nano_soc_baseline.v ;         ;
++----------------------------------+-----------------+------------------------+-------------------------------------------+---------+
+
+
++-----------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary               ;
++---------------------------------------------+-------------+
+; Resource                                    ; Usage       ;
++---------------------------------------------+-------------+
+; Estimate of Logic utilization (ALMs needed) ; 0           ;
+;                                             ;             ;
+; Combinational ALUT usage for logic          ; 0           ;
+;     -- 7 input functions                    ; 0           ;
+;     -- 6 input functions                    ; 0           ;
+;     -- 5 input functions                    ; 0           ;
+;     -- 4 input functions                    ; 0           ;
+;     -- <=3 input functions                  ; 0           ;
+;                                             ;             ;
+; Dedicated logic registers                   ; 0           ;
+;                                             ;             ;
+; I/O pins                                    ; 17          ;
+;                                             ;             ;
+; Total DSP Blocks                            ; 0           ;
+;                                             ;             ;
+; Maximum fan-out node                        ; FPGA_CLK_50 ;
+; Maximum fan-out                             ; 1           ;
+; Total fan-out                               ; 17          ;
+; Average fan-out                             ; 0.50        ;
++---------------------------------------------+-------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                 ;
++----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+------------------------+-----------------------+--------------+
+; Compilation Hierarchy Node ; Combinational ALUTs ; Dedicated Logic Registers ; Block Memory Bits ; DSP Blocks ; Pins ; Virtual Pins ; Full Hierarchy Name    ; Entity Name           ; Library Name ;
++----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+------------------------+-----------------------+--------------+
+; |de0_nano_soc_baseline     ; 0 (0)               ; 0 (0)                     ; 0                 ; 0          ; 17   ; 0            ; |de0_nano_soc_baseline ; de0_nano_soc_baseline ; work         ;
++----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+------------------------+-----------------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
++------------------------------------------------------+
+; General Register Statistics                          ;
++----------------------------------------------+-------+
+; Statistic                                    ; Value ;
++----------------------------------------------+-------+
+; Total registers                              ; 0     ;
+; Number of registers using Synchronous Clear  ; 0     ;
+; Number of registers using Synchronous Load   ; 0     ;
+; Number of registers using Asynchronous Clear ; 0     ;
+; Number of registers using Asynchronous Load  ; 0     ;
+; Number of registers using Clock Enable       ; 0     ;
+; Number of registers using Preset             ; 0     ;
++----------------------------------------------+-------+
+
+
++-----------------------------------------------------+
+; Post-Synthesis Netlist Statistics for Top Partition ;
++-----------------------+-----------------------------+
+; Type                  ; Count                       ;
++-----------------------+-----------------------------+
+; arriav_lcell_comb     ; 1                           ;
+;     normal            ; 1                           ;
+;         0 data inputs ; 1                           ;
+; boundary_port         ; 17                          ;
+;                       ;                             ;
+; Max LUT depth         ; 0.00                        ;
+; Average LUT depth     ; 0.00                        ;
++-----------------------+-----------------------------+
+
+
++-------------------------------+
+; Elapsed Time Per Partition    ;
++----------------+--------------+
+; Partition Name ; Elapsed Time ;
++----------------+--------------+
+; Top            ; 00:00:02     ;
++----------------+--------------+
+
+
++-------------------------------+
+; Analysis & Synthesis Messages ;
++-------------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 23.1std.0 Build 991 11/28/2023 SC Lite Edition
+    Info: Processing started: Sun Jan 18 21:50:04 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off pisca -c pisca
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 8 of the 8 processors detected
+Info (12248): Elaborating Platform Designer system entity "hardware.qsys"
+Info (12250): 2026.01.18.21:51:07 Progress: Loading PHI-trabalho-3/hardware.qsys
+Info (12250): 2026.01.18.21:51:12 Progress: Reading input file
+Info (12250): 2026.01.18.21:51:13 Progress: Adding adc_0 [altera_up_avalon_adc 18.0]
+Info (12250): 2026.01.18.21:51:21 Progress: Parameterizing module adc_0
+Info (12250): 2026.01.18.21:51:21 Progress: Adding clk_0 [clock_source 23.1]
+Info (12250): 2026.01.18.21:51:21 Progress: Parameterizing module clk_0
+Info (12250): 2026.01.18.21:51:21 Progress: Adding jtag_uart_0 [altera_avalon_jtag_uart 23.1]
+Info (12250): 2026.01.18.21:51:22 Progress: Parameterizing module jtag_uart_0
+Info (12250): 2026.01.18.21:51:22 Progress: Adding nios2_gen2_0 [altera_nios2_gen2 23.1]
+Info (12250): 2026.01.18.21:51:23 Progress: Parameterizing module nios2_gen2_0
+Info (12250): 2026.01.18.21:51:23 Progress: Adding onchip_memory2_0 [altera_avalon_onchip_memory2 23.1]
+Info (12250): 2026.01.18.21:51:23 Progress: Parameterizing module onchip_memory2_0
+Info (12250): 2026.01.18.21:51:23 Progress: Adding pio_0 [altera_avalon_pio 23.1]
+Info (12250): 2026.01.18.21:51:24 Progress: Parameterizing module pio_0
+Info (12250): 2026.01.18.21:51:24 Progress: Adding spi_0 [altera_avalon_spi 23.1]
+Info (12250): 2026.01.18.21:51:24 Progress: Parameterizing module spi_0
+Info (12250): 2026.01.18.21:51:24 Progress: Adding sysid_qsys_0 [altera_avalon_sysid_qsys 23.1]
+Info (12250): 2026.01.18.21:51:24 Progress: Parameterizing module sysid_qsys_0
+Info (12250): 2026.01.18.21:51:24 Progress: Adding timer_0 [altera_avalon_timer 23.1]
+Info (12250): 2026.01.18.21:51:24 Progress: Parameterizing module timer_0
+Info (12250): 2026.01.18.21:51:24 Progress: Building connections
+Info (12250): 2026.01.18.21:51:25 Progress: Parameterizing connections
+Info (12250): 2026.01.18.21:51:25 Progress: Validating
+Info (12250): 2026.01.18.21:51:30 Progress: Done reading input file
+Info (12250): Hardware.jtag_uart_0: JTAG UART IP input clock need to be at least double (2x) the operating frequency of JTAG TCK on board
+Warning (12251): Hardware.nios2_gen2_0: Nios II cores are not recommended for new projects and are subject to removal in a future release. Nios V cores are the recommended replacement as applicable.
+Info (12250): Hardware.sysid_qsys_0: System ID is not assigned automatically. Edit the System ID parameter to provide a unique ID
+Info (12250): Hardware.sysid_qsys_0: Time stamp will be automatically updated when this component is generated.
+Info (12250): Hardware: Generating hardware "hardware" for QUARTUS_SYNTH
+Info (12250): Adc_0: Starting Generation of ADC Controller for DE-series Board
+Info (12250): Adc_0: C:/intelfpga_lite/23.1std/ip/altera/university_program/input_output/altera_up_avalon_adc/hdl/altera_up_avalon_adv_adc.v C:/Users/gabin/AppData/Local/Temp/alt0472_323662844148725294.dir/0002_sopcgen/hardware_adc_0.v
+Info (12250): Adc_0: "hardware" instantiated altera_up_avalon_adc "adc_0"
+Info (12250): Jtag_uart_0: Starting RTL generation for module 'hardware_jtag_uart_0'
+Info (12250): Jtag_uart_0:   Generation command is [exec C:/intelfpga_lite/23.1std/quartus/bin64/perl/bin/perl.exe -I C:/intelfpga_lite/23.1std/quartus/bin64/perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_jtag_uart -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_jtag_uart/generate_rtl.pl --name=hardware_jtag_uart_0 --dir=C:/Users/gabin/AppData/Local/Temp/alt0472_323662844148725294.dir/0005_jtag_uart_0_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/gabin/AppData/Local/Temp/alt0472_323662844148725294.dir/0005_jtag_uart_0_gen//hardware_jtag_uart_0_component_configuration.pl  --do_build_sim=0  ]
+Info (12250): Jtag_uart_0: Done RTL generation for module 'hardware_jtag_uart_0'
+Info (12250): Jtag_uart_0: "hardware" instantiated altera_avalon_jtag_uart "jtag_uart_0"
+Info (12250): Nios2_gen2_0: "hardware" instantiated altera_nios2_gen2 "nios2_gen2_0"
+Info (12250): Onchip_memory2_0: Starting RTL generation for module 'hardware_onchip_memory2_0'
+Info (12250): Onchip_memory2_0:   Generation command is [exec C:/intelfpga_lite/23.1std/quartus/bin64/perl/bin/perl.exe -I C:/intelfpga_lite/23.1std/quartus/bin64/perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2 -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2/generate_rtl.pl --name=hardware_onchip_memory2_0 --dir=C:/Users/gabin/AppData/Local/Temp/alt0472_323662844148725294.dir/0006_onchip_memory2_0_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/gabin/AppData/Local/Temp/alt0472_323662844148725294.dir/0006_onchip_memory2_0_gen//hardware_onchip_memory2_0_component_configuration.pl  --do_build_sim=0  ]
+Info (12250): Onchip_memory2_0: Done RTL generation for module 'hardware_onchip_memory2_0'
+Info (12250): Onchip_memory2_0: "hardware" instantiated altera_avalon_onchip_memory2 "onchip_memory2_0"
+Info (12250): Pio_0: Starting RTL generation for module 'hardware_pio_0'
+Info (12250): Pio_0:   Generation command is [exec C:/intelfpga_lite/23.1std/quartus/bin64/perl/bin/perl.exe -I C:/intelfpga_lite/23.1std/quartus/bin64/perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio/generate_rtl.pl --name=hardware_pio_0 --dir=C:/Users/gabin/AppData/Local/Temp/alt0472_323662844148725294.dir/0007_pio_0_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/gabin/AppData/Local/Temp/alt0472_323662844148725294.dir/0007_pio_0_gen//hardware_pio_0_component_configuration.pl  --do_build_sim=0  ]
+Info (12250): Pio_0: Done RTL generation for module 'hardware_pio_0'
+Info (12250): Pio_0: "hardware" instantiated altera_avalon_pio "pio_0"
+Info (12250): Spi_0: Starting RTL generation for module 'hardware_spi_0'
+Info (12250): Spi_0:   Generation command is [exec C:/intelfpga_lite/23.1std/quartus/bin64/perl/bin/perl.exe -I C:/intelfpga_lite/23.1std/quartus/bin64/perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_spi -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_spi/generate_rtl.pl --name=hardware_spi_0 --dir=C:/Users/gabin/AppData/Local/Temp/alt0472_323662844148725294.dir/0008_spi_0_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/gabin/AppData/Local/Temp/alt0472_323662844148725294.dir/0008_spi_0_gen//hardware_spi_0_component_configuration.pl  --do_build_sim=0  ]
+Info (12250): Spi_0: Done RTL generation for module 'hardware_spi_0'
+Info (12250): Spi_0: "hardware" instantiated altera_avalon_spi "spi_0"
+Info (12250): Sysid_qsys_0: "hardware" instantiated altera_avalon_sysid_qsys "sysid_qsys_0"
+Info (12250): Timer_0: Starting RTL generation for module 'hardware_timer_0'
+Info (12250): Timer_0:   Generation command is [exec C:/intelFPGA_lite/23.1std/quartus/bin64//perl/bin/perl.exe -I C:/intelFPGA_lite/23.1std/quartus/bin64//perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/common -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_timer -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/sopc_builder_ip/altera_avalon_timer/generate_rtl.pl --name=hardware_timer_0 --dir=C:/Users/gabin/AppData/Local/Temp/alt0472_323662844148725294.dir/0010_timer_0_gen/ --quartus_dir=C:/intelfpga_lite/23.1std/quartus --verilog --config=C:/Users/gabin/AppData/Local/Temp/alt0472_323662844148725294.dir/0010_timer_0_gen//hardware_timer_0_component_configuration.pl  --do_build_sim=0  ]
+Info (12250): Timer_0: Done RTL generation for module 'hardware_timer_0'
+Info (12250): Timer_0: "hardware" instantiated altera_avalon_timer "timer_0"
+Info (12250): Avalon_st_adapter: Inserting error_adapter: error_adapter_0
+Info (12250): Avalon_st_adapter_001: Inserting error_adapter: error_adapter_0
+Info (12250): Avalon_st_adapter_002: Inserting error_adapter: error_adapter_0
+Info (12250): Avalon_st_adapter_003: Inserting error_adapter: error_adapter_0
+Info (12250): Avalon_st_adapter_004: Inserting error_adapter: error_adapter_0
+Info (12250): Avalon_st_adapter_005: Inserting error_adapter: error_adapter_0
+Info (12250): Avalon_st_adapter_006: Inserting error_adapter: error_adapter_0
+Info (12250): Avalon_st_adapter_007: Inserting error_adapter: error_adapter_0
+Info (12250): Mm_interconnect_0: "hardware" instantiated altera_mm_interconnect "mm_interconnect_0"
+Info (12250): Irq_mapper: "hardware" instantiated altera_irq_mapper "irq_mapper"
+Info (12250): Rst_controller: "hardware" instantiated altera_reset_controller "rst_controller"
+Info (12250): Cpu: Starting RTL generation for module 'hardware_nios2_gen2_0_cpu'
+Info (12250): Cpu:   Generation command is [exec C:/intelFPGA_lite/23.1std/quartus/bin64//perl/bin/perl.exe -I C:/intelFPGA_lite/23.1std/quartus/bin64//perl/lib -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin/europa -I C:/intelfpga_lite/23.1std/quartus/sopc_builder/bin -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/cpu_lib -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/nios_lib -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2 -I C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2 -- C:/intelfpga_lite/23.1std/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/generate_rtl.pl --name=hardware_nios2_gen2_0_cpu --dir=C:/Users/gabin/AppData/Local/Temp/alt0472_323662844148725294.dir/0013_cpu_gen/ --quartus_bindir=C:/intelFPGA_lite/23.1std/quartus/bin64/ --verilog --config=C:/Users/gabin/AppData/Local/Temp/alt0472_323662844148725294.dir/0013_cpu_gen//hardware_nios2_gen2_0_cpu_processor_configuration.pl  --do_build_sim=0  ]
+Info (12250): Cpu: # 2026.01.18 21:53:53 (*) Starting Nios II generation
+Info (12250): Cpu: # 2026.01.18 21:53:53 (*)   Elaborating CPU configuration settings
+Info (12250): Cpu: # 2026.01.18 21:53:53 (*)   Creating all objects for CPU
+Info (12250): Cpu: # 2026.01.18 21:53:53 (*)     Testbench
+Info (12250): Cpu: # 2026.01.18 21:53:53 (*)     Instruction decoding
+Info (12250): Cpu: # 2026.01.18 21:53:53 (*)       Instruction fields
+Info (12250): Cpu: # 2026.01.18 21:53:53 (*)       Instruction decodes
+Info (12250): Cpu: # 2026.01.18 21:53:55 (*)       Signals for RTL simulation waveforms
+Info (12250): Cpu: # 2026.01.18 21:53:55 (*)       Instruction controls
+Info (12250): Cpu: # 2026.01.18 21:53:55 (*)     Pipeline frontend
+Info (12250): Cpu: # 2026.01.18 21:53:55 (*)     Pipeline backend
+Info (12250): Cpu: # 2026.01.18 21:54:23 (*)   Generating RTL from CPU objects
+Info (12250): Cpu: # 2026.01.18 21:54:23 (*)   Creating plain-text RTL
+Info (12250): Cpu: # 2026.01.18 21:54:56 (*) Done Nios II generation
+Info (12250): Cpu: Done RTL generation for module 'hardware_nios2_gen2_0_cpu'
+Info (12250): Cpu: "nios2_gen2_0" instantiated altera_nios2_gen2_unit "cpu"
+Info (12250): Nios2_gen2_0_data_master_translator: "mm_interconnect_0" instantiated altera_merlin_master_translator "nios2_gen2_0_data_master_translator"
+Info (12250): Adc_0_adc_slave_translator: "mm_interconnect_0" instantiated altera_merlin_slave_translator "adc_0_adc_slave_translator"
+Info (12250): Nios2_gen2_0_data_master_agent: "mm_interconnect_0" instantiated altera_merlin_master_agent "nios2_gen2_0_data_master_agent"
+Info (12250): Adc_0_adc_slave_agent: "mm_interconnect_0" instantiated altera_merlin_slave_agent "adc_0_adc_slave_agent"
+Info (12250): Adc_0_adc_slave_agent_rsp_fifo: "mm_interconnect_0" instantiated altera_avalon_sc_fifo "adc_0_adc_slave_agent_rsp_fifo"
+Info (12250): Router: "mm_interconnect_0" instantiated altera_merlin_router "router"
+Info (12250): Router_001: "mm_interconnect_0" instantiated altera_merlin_router "router_001"
+Info (12250): Router_002: "mm_interconnect_0" instantiated altera_merlin_router "router_002"
+Info (12250): Router_005: "mm_interconnect_0" instantiated altera_merlin_router "router_005"
+Info (12250): Nios2_gen2_0_data_master_limiter: "mm_interconnect_0" instantiated altera_merlin_traffic_limiter "nios2_gen2_0_data_master_limiter"
+Info (12250): Reusing file C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_avalon_sc_fifo.v
+Info (12250): Cmd_demux: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "cmd_demux"
+Info (12250): Cmd_demux_001: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "cmd_demux_001"
+Info (12250): Cmd_mux: "mm_interconnect_0" instantiated altera_merlin_multiplexer "cmd_mux"
+Info (12250): Cmd_mux_003: "mm_interconnect_0" instantiated altera_merlin_multiplexer "cmd_mux_003"
+Info (12250): Reusing file C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_merlin_arbitrator.sv
+Info (12250): Rsp_demux: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "rsp_demux"
+Info (12250): Rsp_demux_003: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "rsp_demux_003"
+Info (12250): Rsp_mux: "mm_interconnect_0" instantiated altera_merlin_multiplexer "rsp_mux"
+Info (12250): Reusing file C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_merlin_arbitrator.sv
+Info (12250): Rsp_mux_001: "mm_interconnect_0" instantiated altera_merlin_multiplexer "rsp_mux_001"
+Info (12250): Reusing file C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_merlin_arbitrator.sv
+Info (12250): Avalon_st_adapter: "mm_interconnect_0" instantiated altera_avalon_st_adapter "avalon_st_adapter"
+Info (12250): Error_adapter_0: "avalon_st_adapter" instantiated error_adapter "error_adapter_0"
+Info (12250): Hardware: Done "hardware" with 33 modules, 55 files
+Info (12249): Finished elaborating Platform Designer system entity "hardware.qsys"
+Info (12021): Found 1 design units, including 1 entities, in source file de0_nano_soc_baseline.v
+    Info (12023): Found entity 1: de0_nano_soc_baseline File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 40
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/hardware.v
+    Info (12023): Found entity 1: hardware File: C:/PHI-trabalho-3/db/ip/hardware/hardware.v Line: 6
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/altera_avalon_sc_fifo.v
+    Info (12023): Found entity 1: altera_avalon_sc_fifo File: C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_avalon_sc_fifo.v Line: 21
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/altera_avalon_st_pipeline_base.v
+    Info (12023): Found entity 1: altera_avalon_st_pipeline_base File: C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_avalon_st_pipeline_base.v Line: 22
+Info (12021): Found 2 design units, including 2 entities, in source file db/ip/hardware/submodules/altera_merlin_arbitrator.sv
+    Info (12023): Found entity 1: altera_merlin_arbitrator File: C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_merlin_arbitrator.sv Line: 103
+    Info (12023): Found entity 2: altera_merlin_arb_adder File: C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_merlin_arbitrator.sv Line: 228
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/altera_merlin_burst_uncompressor.sv
+    Info (12023): Found entity 1: altera_merlin_burst_uncompressor File: C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_merlin_burst_uncompressor.sv Line: 40
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/altera_merlin_master_agent.sv
+    Info (12023): Found entity 1: altera_merlin_master_agent File: C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_merlin_master_agent.sv Line: 28
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/altera_merlin_master_translator.sv
+    Info (12023): Found entity 1: altera_merlin_master_translator File: C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_merlin_master_translator.sv Line: 32
+Info (12021): Found 2 design units, including 2 entities, in source file db/ip/hardware/submodules/altera_merlin_reorder_memory.sv
+    Info (12023): Found entity 1: altera_merlin_reorder_memory File: C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_merlin_reorder_memory.sv Line: 28
+    Info (12023): Found entity 2: memory_pointer_controller File: C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_merlin_reorder_memory.sv Line: 185
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/altera_merlin_slave_agent.sv
+    Info (12023): Found entity 1: altera_merlin_slave_agent File: C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_merlin_slave_agent.sv Line: 34
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/altera_merlin_slave_translator.sv
+    Info (12023): Found entity 1: altera_merlin_slave_translator File: C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_merlin_slave_translator.sv Line: 35
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/altera_merlin_traffic_limiter.sv
+    Info (12023): Found entity 1: altera_merlin_traffic_limiter File: C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_merlin_traffic_limiter.sv Line: 49
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/altera_nios2_gen2_rtl_module.sv
+    Info (12023): Found entity 1: altera_nios2_gen2_rtl_module File: C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_nios2_gen2_rtl_module.sv Line: 14
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/altera_reset_controller.v
+    Info (12023): Found entity 1: altera_reset_controller File: C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_reset_controller.v Line: 42
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/altera_reset_synchronizer.v
+    Info (12023): Found entity 1: altera_reset_synchronizer File: C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_reset_synchronizer.v Line: 24
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/altera_up_avalon_adv_adc.v
+    Info (12023): Found entity 1: altera_up_avalon_adv_adc File: C:/PHI-trabalho-3/db/ip/hardware/submodules/altera_up_avalon_adv_adc.v Line: 23
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_adc_0.v
+    Info (12023): Found entity 1: hardware_adc_0 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_adc_0.v Line: 22
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_irq_mapper.sv
+    Info (12023): Found entity 1: hardware_irq_mapper File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_irq_mapper.sv Line: 31
+Info (12021): Found 5 design units, including 5 entities, in source file db/ip/hardware/submodules/hardware_jtag_uart_0.v
+    Info (12023): Found entity 1: hardware_jtag_uart_0_sim_scfifo_w File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_jtag_uart_0.v Line: 21
+    Info (12023): Found entity 2: hardware_jtag_uart_0_scfifo_w File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_jtag_uart_0.v Line: 78
+    Info (12023): Found entity 3: hardware_jtag_uart_0_sim_scfifo_r File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_jtag_uart_0.v Line: 164
+    Info (12023): Found entity 4: hardware_jtag_uart_0_scfifo_r File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_jtag_uart_0.v Line: 243
+    Info (12023): Found entity 5: hardware_jtag_uart_0 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_jtag_uart_0.v Line: 331
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_mm_interconnect_0.v
+    Info (12023): Found entity 1: hardware_mm_interconnect_0 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0.v Line: 9
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_mm_interconnect_0_avalon_st_adapter.v
+    Info (12023): Found entity 1: hardware_mm_interconnect_0_avalon_st_adapter File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_avalon_st_adapter.v Line: 9
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv
+    Info (12023): Found entity 1: hardware_mm_interconnect_0_avalon_st_adapter_error_adapter_0 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv Line: 66
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_mm_interconnect_0_cmd_demux.sv
+    Info (12023): Found entity 1: hardware_mm_interconnect_0_cmd_demux File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_cmd_demux.sv Line: 43
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_mm_interconnect_0_cmd_demux_001.sv
+    Info (12023): Found entity 1: hardware_mm_interconnect_0_cmd_demux_001 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_cmd_demux_001.sv Line: 43
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_mm_interconnect_0_cmd_mux.sv
+    Info (12023): Found entity 1: hardware_mm_interconnect_0_cmd_mux File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_cmd_mux.sv Line: 51
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_mm_interconnect_0_cmd_mux_003.sv
+    Info (12023): Found entity 1: hardware_mm_interconnect_0_cmd_mux_003 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_cmd_mux_003.sv Line: 51
+Info (12021): Found 2 design units, including 2 entities, in source file db/ip/hardware/submodules/hardware_mm_interconnect_0_router.sv
+    Info (12023): Found entity 1: hardware_mm_interconnect_0_router_default_decode File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_router.sv Line: 45
+    Info (12023): Found entity 2: hardware_mm_interconnect_0_router File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_router.sv Line: 84
+Info (12021): Found 2 design units, including 2 entities, in source file db/ip/hardware/submodules/hardware_mm_interconnect_0_router_001.sv
+    Info (12023): Found entity 1: hardware_mm_interconnect_0_router_001_default_decode File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_router_001.sv Line: 45
+    Info (12023): Found entity 2: hardware_mm_interconnect_0_router_001 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_router_001.sv Line: 84
+Info (12021): Found 2 design units, including 2 entities, in source file db/ip/hardware/submodules/hardware_mm_interconnect_0_router_002.sv
+    Info (12023): Found entity 1: hardware_mm_interconnect_0_router_002_default_decode File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_router_002.sv Line: 45
+    Info (12023): Found entity 2: hardware_mm_interconnect_0_router_002 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_router_002.sv Line: 84
+Info (12021): Found 2 design units, including 2 entities, in source file db/ip/hardware/submodules/hardware_mm_interconnect_0_router_005.sv
+    Info (12023): Found entity 1: hardware_mm_interconnect_0_router_005_default_decode File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_router_005.sv Line: 45
+    Info (12023): Found entity 2: hardware_mm_interconnect_0_router_005 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_router_005.sv Line: 84
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_mm_interconnect_0_rsp_demux.sv
+    Info (12023): Found entity 1: hardware_mm_interconnect_0_rsp_demux File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_rsp_demux.sv Line: 43
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_mm_interconnect_0_rsp_demux_003.sv
+    Info (12023): Found entity 1: hardware_mm_interconnect_0_rsp_demux_003 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_rsp_demux_003.sv Line: 43
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_mm_interconnect_0_rsp_mux.sv
+    Info (12023): Found entity 1: hardware_mm_interconnect_0_rsp_mux File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_rsp_mux.sv Line: 51
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_mm_interconnect_0_rsp_mux_001.sv
+    Info (12023): Found entity 1: hardware_mm_interconnect_0_rsp_mux_001 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_mm_interconnect_0_rsp_mux_001.sv Line: 51
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_nios2_gen2_0.v
+    Info (12023): Found entity 1: hardware_nios2_gen2_0 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0.v Line: 9
+Info (12021): Found 27 design units, including 27 entities, in source file db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v
+    Info (12023): Found entity 1: hardware_nios2_gen2_0_cpu_ic_data_module File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 21
+    Info (12023): Found entity 2: hardware_nios2_gen2_0_cpu_ic_tag_module File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 89
+    Info (12023): Found entity 3: hardware_nios2_gen2_0_cpu_bht_module File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 158
+    Info (12023): Found entity 4: hardware_nios2_gen2_0_cpu_register_bank_a_module File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 227
+    Info (12023): Found entity 5: hardware_nios2_gen2_0_cpu_register_bank_b_module File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 293
+    Info (12023): Found entity 6: hardware_nios2_gen2_0_cpu_dc_tag_module File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 359
+    Info (12023): Found entity 7: hardware_nios2_gen2_0_cpu_dc_data_module File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 425
+    Info (12023): Found entity 8: hardware_nios2_gen2_0_cpu_dc_victim_module File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 494
+    Info (12023): Found entity 9: hardware_nios2_gen2_0_cpu_nios2_oci_debug File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 562
+    Info (12023): Found entity 10: hardware_nios2_gen2_0_cpu_nios2_oci_break File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 721
+    Info (12023): Found entity 11: hardware_nios2_gen2_0_cpu_nios2_oci_xbrk File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 1014
+    Info (12023): Found entity 12: hardware_nios2_gen2_0_cpu_nios2_oci_dbrk File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 1275
+    Info (12023): Found entity 13: hardware_nios2_gen2_0_cpu_nios2_oci_itrace File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 1464
+    Info (12023): Found entity 14: hardware_nios2_gen2_0_cpu_nios2_oci_td_mode File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 1655
+    Info (12023): Found entity 15: hardware_nios2_gen2_0_cpu_nios2_oci_dtrace File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 1723
+    Info (12023): Found entity 16: hardware_nios2_gen2_0_cpu_nios2_oci_compute_input_tm_cnt File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 1805
+    Info (12023): Found entity 17: hardware_nios2_gen2_0_cpu_nios2_oci_fifo_wrptr_inc File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 1877
+    Info (12023): Found entity 18: hardware_nios2_gen2_0_cpu_nios2_oci_fifo_cnt_inc File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 1920
+    Info (12023): Found entity 19: hardware_nios2_gen2_0_cpu_nios2_oci_fifo File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 1967
+    Info (12023): Found entity 20: hardware_nios2_gen2_0_cpu_nios2_oci_pib File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 2453
+    Info (12023): Found entity 21: hardware_nios2_gen2_0_cpu_nios2_oci_im File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 2476
+    Info (12023): Found entity 22: hardware_nios2_gen2_0_cpu_nios2_performance_monitors File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 2546
+    Info (12023): Found entity 23: hardware_nios2_gen2_0_cpu_nios2_avalon_reg File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 2563
+    Info (12023): Found entity 24: hardware_nios2_gen2_0_cpu_ociram_sp_ram_module File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 2656
+    Info (12023): Found entity 25: hardware_nios2_gen2_0_cpu_nios2_ocimem File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 2721
+    Info (12023): Found entity 26: hardware_nios2_gen2_0_cpu_nios2_oci File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 2902
+    Info (12023): Found entity 27: hardware_nios2_gen2_0_cpu File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu.v Line: 3447
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu_debug_slave_sysclk.v
+    Info (12023): Found entity 1: hardware_nios2_gen2_0_cpu_debug_slave_sysclk File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu_debug_slave_sysclk.v Line: 21
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu_debug_slave_tck.v
+    Info (12023): Found entity 1: hardware_nios2_gen2_0_cpu_debug_slave_tck File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu_debug_slave_tck.v Line: 21
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu_debug_slave_wrapper.v
+    Info (12023): Found entity 1: hardware_nios2_gen2_0_cpu_debug_slave_wrapper File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu_debug_slave_wrapper.v Line: 21
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu_mult_cell.v
+    Info (12023): Found entity 1: hardware_nios2_gen2_0_cpu_mult_cell File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu_mult_cell.v Line: 21
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu_test_bench.v
+    Info (12023): Found entity 1: hardware_nios2_gen2_0_cpu_test_bench File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_nios2_gen2_0_cpu_test_bench.v Line: 21
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_onchip_memory2_0.v
+    Info (12023): Found entity 1: hardware_onchip_memory2_0 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_onchip_memory2_0.v Line: 21
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_pio_0.v
+    Info (12023): Found entity 1: hardware_pio_0 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_pio_0.v Line: 21
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_spi_0.v
+    Info (12023): Found entity 1: hardware_spi_0 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_spi_0.v Line: 42
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_sysid_qsys_0.v
+    Info (12023): Found entity 1: hardware_sysid_qsys_0 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_sysid_qsys_0.v Line: 34
+Info (12021): Found 1 design units, including 1 entities, in source file db/ip/hardware/submodules/hardware_timer_0.v
+    Info (12023): Found entity 1: hardware_timer_0 File: C:/PHI-trabalho-3/db/ip/hardware/submodules/hardware_timer_0.v Line: 21
+Info (12127): Elaborating entity "de0_nano_soc_baseline" for the top level hierarchy
+Warning (10034): Output port "LED" at de0_nano_soc_baseline.v(140) has no driver File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 140
+Warning (12189): Intel FPGA IP Evaluation Mode (Simulation-Only) feature is turned on for all cores in the design
+    Warning (12191): Some cores in this design do not support the Intel FPGA IP Evaluation Mode feature
+        Warning (12192): "Nios II Embedded Processor Encrypted output" does not support the Intel FPGA IP Evaluation Mode feature
+Warning (13024): Output pins are stuck at VCC or GND
+    Warning (13410): Pin "LED[0]" is stuck at GND File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 140
+    Warning (13410): Pin "LED[1]" is stuck at GND File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 140
+    Warning (13410): Pin "LED[2]" is stuck at GND File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 140
+    Warning (13410): Pin "LED[3]" is stuck at GND File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 140
+    Warning (13410): Pin "LED[4]" is stuck at GND File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 140
+    Warning (13410): Pin "LED[5]" is stuck at GND File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 140
+    Warning (13410): Pin "LED[6]" is stuck at GND File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 140
+    Warning (13410): Pin "LED[7]" is stuck at GND File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 140
+Warning (20013): Ignored 23 assignments for entity "altera_avalon_sc_fifo" -- entity does not exist in design
+Warning (20013): Ignored 64 assignments for entity "altera_merlin_master_agent" -- entity does not exist in design
+Warning (20013): Ignored 55 assignments for entity "altera_merlin_master_translator" -- entity does not exist in design
+Warning (20013): Ignored 53 assignments for entity "altera_merlin_slave_agent" -- entity does not exist in design
+Warning (20013): Ignored 68 assignments for entity "altera_merlin_slave_translator" -- entity does not exist in design
+Warning (20013): Ignored 34 assignments for entity "altera_merlin_traffic_limiter" -- entity does not exist in design
+Warning (20013): Ignored 35 assignments for entity "altera_reset_controller" -- entity does not exist in design
+Warning (20013): Ignored 19 assignments for entity "hardware" -- entity does not exist in design
+Warning (20013): Ignored 14 assignments for entity "hardware_irq_mapper" -- entity does not exist in design
+Warning (20013): Ignored 24 assignments for entity "hardware_jtag_uart_0" -- entity does not exist in design
+Warning (20013): Ignored 12 assignments for entity "hardware_mm_interconnect_0" -- entity does not exist in design
+Warning (20013): Ignored 32 assignments for entity "hardware_mm_interconnect_0_avalon_st_adapter" -- entity does not exist in design
+Warning (20013): Ignored 19 assignments for entity "hardware_mm_interconnect_0_avalon_st_adapter_error_adapter_0" -- entity does not exist in design
+Warning (20013): Ignored 17 assignments for entity "hardware_mm_interconnect_0_cmd_demux" -- entity does not exist in design
+Warning (20013): Ignored 17 assignments for entity "hardware_mm_interconnect_0_cmd_demux_001" -- entity does not exist in design
+Warning (20013): Ignored 19 assignments for entity "hardware_mm_interconnect_0_cmd_mux" -- entity does not exist in design
+Warning (20013): Ignored 19 assignments for entity "hardware_mm_interconnect_0_cmd_mux_003" -- entity does not exist in design
+Warning (20013): Ignored 36 assignments for entity "hardware_mm_interconnect_0_router" -- entity does not exist in design
+Warning (20013): Ignored 36 assignments for entity "hardware_mm_interconnect_0_router_001" -- entity does not exist in design
+Warning (20013): Ignored 36 assignments for entity "hardware_mm_interconnect_0_router_002" -- entity does not exist in design
+Warning (20013): Ignored 36 assignments for entity "hardware_mm_interconnect_0_router_005" -- entity does not exist in design
+Warning (20013): Ignored 17 assignments for entity "hardware_mm_interconnect_0_rsp_demux" -- entity does not exist in design
+Warning (20013): Ignored 17 assignments for entity "hardware_mm_interconnect_0_rsp_demux_003" -- entity does not exist in design
+Warning (20013): Ignored 19 assignments for entity "hardware_mm_interconnect_0_rsp_mux" -- entity does not exist in design
+Warning (20013): Ignored 19 assignments for entity "hardware_mm_interconnect_0_rsp_mux_001" -- entity does not exist in design
+Warning (20013): Ignored 172 assignments for entity "hardware_nios2_gen2_0" -- entity does not exist in design
+Warning (20013): Ignored 179 assignments for entity "hardware_nios2_gen2_0_cpu" -- entity does not exist in design
+Warning (20013): Ignored 36 assignments for entity "hardware_onchip_memory2_0" -- entity does not exist in design
+Warning (20013): Ignored 22 assignments for entity "hardware_pio_0" -- entity does not exist in design
+Warning (20013): Ignored 24 assignments for entity "hardware_spi_0" -- entity does not exist in design
+Warning (20013): Ignored 10 assignments for entity "hardware_sysid_qsys_0" -- entity does not exist in design
+Warning (20013): Ignored 26 assignments for entity "hardware_timer_0" -- entity does not exist in design
+Info (144001): Generated suppressed messages file C:/PHI-trabalho-3/output_files/pisca.map.smsg
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Warning (21074): Design contains 9 input pin(s) that do not drive logic
+    Warning (15610): No output dependent on input pin "FPGA_CLK_50" File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 44
+    Warning (15610): No output dependent on input pin "FPGA_CLK2_50" File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 45
+    Warning (15610): No output dependent on input pin "FPGA_CLK3_50" File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 46
+    Warning (15610): No output dependent on input pin "KEY[0]" File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 136
+    Warning (15610): No output dependent on input pin "KEY[1]" File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 136
+    Warning (15610): No output dependent on input pin "SW[0]" File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 146
+    Warning (15610): No output dependent on input pin "SW[1]" File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 146
+    Warning (15610): No output dependent on input pin "SW[2]" File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 146
+    Warning (15610): No output dependent on input pin "SW[3]" File: C:/PHI-trabalho-3/de0_nano_soc_baseline.v Line: 146
+Info (21057): Implemented 17 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 9 input pins
+    Info (21059): Implemented 8 output pins
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 57 warnings
+    Info: Peak virtual memory: 4832 megabytes
+    Info: Processing ended: Sun Jan 18 21:56:04 2026
+    Info: Elapsed time: 00:06:00
+    Info: Total CPU time (on all processors): 00:04:29
+
+
++------------------------------------------+
+; Analysis & Synthesis Suppressed Messages ;
++------------------------------------------+
+The suppressed messages can be found in C:/PHI-trabalho-3/output_files/pisca.map.smsg.
+
+

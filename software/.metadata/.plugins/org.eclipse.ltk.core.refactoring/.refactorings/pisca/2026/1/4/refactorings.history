@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;pisca/pisca&apos; to &apos;pisca.c&apos;" description="Rename resource &apos;pisca&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="pisca" name="pisca.c" stamp="1768704438932" updateReferences="true"/>
+</session>

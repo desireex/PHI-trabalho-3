@@ -3,15 +3,11 @@
  <debug showDebugMenu="0" />
  <systemtable filter="All Interfaces">
   <columns>
-   <connections preferredWidth="159" />
+   <connections preferredWidth="143" />
    <irq preferredWidth="34" />
   </columns>
  </systemtable>
- <library
-   expandedCategories="Library/Processors and Peripherals/Peripherals,Library/University Program,Library/University Program/Generic IO,Library/Processors and Peripherals,Project,Library" />
+ <library expandedCategories="Project,Library" />
  <window width="1938" height="1038" x="-9" y="-9" />
- <generation
-   path="C:/Users/desir/PHI/trabalho_3/"
-   synthesis="VHDL"
-   simulation="VHDL" />
+ <generation path="" synthesis="VHDL" simulation="VHDL" />
 </preferences>

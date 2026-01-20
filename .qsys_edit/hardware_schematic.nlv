@@ -1,8 +1,25 @@
 # # File gsaved with Nlview version 6.3.8  2013-12-19 bk=1.2992 VDI=34 GEI=35
 # 
-preplace inst unsaved.clk_0 -pg 1 -lvl 1 -y 30
-preplace inst unsaved -pg 1 -lvl 1 -y 40 -regy -20
-preplace netloc EXPORT<net_container>unsaved</net_container>(SLAVE)unsaved.reset,(SLAVE)clk_0.clk_in_reset) 1 0 1 NJ
-preplace netloc EXPORT<net_container>unsaved</net_container>(SLAVE)clk_0.clk_in,(SLAVE)unsaved.clk) 1 0 1 NJ
-levelinfo -pg 1 0 50 270
-levelinfo -hier unsaved 60 90 260
+preplace inst hardware.nios2_gen2_0.clock_bridge -pg 1
+preplace inst hardware.timer_0 -pg 1 -lvl 3 -y 360
+preplace inst hardware.nios2_gen2_0 -pg 1 -lvl 1 -y 80
+preplace inst hardware.jtag_uart_0 -pg 1 -lvl 3 -y 260
+preplace inst hardware.pio_0 -pg 1 -lvl 3 -y 460
+preplace inst hardware.onchip_memory2_0 -pg 1 -lvl 3 -y 560
+preplace inst hardware -pg 1 -lvl 1 -y 40 -regy -20
+preplace inst hardware.sysid_qsys_0 -pg 1 -lvl 3 -y 640
+preplace inst hardware.nios2_gen2_0.reset_bridge -pg 1
+preplace inst hardware.spi_0 -pg 1 -lvl 3 -y 40
+preplace inst hardware.nios2_gen2_0.cpu -pg 1
+preplace inst hardware.adc_0 -pg 1 -lvl 3 -y 160
+preplace inst hardware.clk_0 -pg 1 -lvl 2 -y 330
+preplace netloc INTERCONNECT<net_container>hardware</net_container>(SLAVE)onchip_memory2_0.reset1,(SLAVE)spi_0.reset,(SLAVE)nios2_gen2_0.reset,(SLAVE)timer_0.reset,(MASTER)clk_0.clk_reset,(SLAVE)jtag_uart_0.reset,(SLAVE)adc_0.reset,(SLAVE)clk_0.clk_in_reset,(MASTER)nios2_gen2_0.debug_reset_request,(SLAVE)sysid_qsys_0.reset,(SLAVE)pio_0.reset) 1 0 3 100 240 480 230 800
+preplace netloc FAN_OUT<net_container>hardware</net_container>(SLAVE)jtag_uart_0.clk,(SLAVE)pio_0.clk,(SLAVE)nios2_gen2_0.clk,(SLAVE)timer_0.clk,(SLAVE)sysid_qsys_0.clk,(SLAVE)spi_0.clk,(SLAVE)onchip_memory2_0.clk1,(SLAVE)adc_0.clk,(MASTER)clk_0.clk) 1 0 3 60 260 NJ 170 780
+preplace netloc EXPORT<net_container>hardware</net_container>(SLAVE)hardware.pio,(SLAVE)pio_0.external_connection) 1 0 3 NJ 490 NJ 490 NJ
+preplace netloc FAN_OUT<net_container>hardware</net_container>(SLAVE)jtag_uart_0.irq,(MASTER)nios2_gen2_0.irq,(SLAVE)spi_0.irq,(SLAVE)timer_0.irq) 1 1 2 500 250 820
+preplace netloc INTERCONNECT<net_container>hardware</net_container>(SLAVE)timer_0.s1,(SLAVE)spi_0.spi_control_port,(MASTER)nios2_gen2_0.data_master,(SLAVE)sysid_qsys_0.control_slave,(SLAVE)adc_0.adc_slave,(SLAVE)pio_0.s1,(MASTER)nios2_gen2_0.instruction_master,(SLAVE)nios2_gen2_0.debug_mem_slave,(SLAVE)onchip_memory2_0.s1,(SLAVE)jtag_uart_0.avalon_jtag_slave) 1 0 3 80 220 460 150 840
+preplace netloc EXPORT<net_container>hardware</net_container>(SLAVE)hardware.spi,(SLAVE)spi_0.external) 1 0 3 NJ 280 NJ 190 NJ
+preplace netloc EXPORT<net_container>hardware</net_container>(SLAVE)hardware.clk,(SLAVE)clk_0.clk_in) 1 0 2 NJ 340 NJ
+preplace netloc EXPORT<net_container>hardware</net_container>(SLAVE)hardware.adc,(SLAVE)adc_0.external_interface) 1 0 3 NJ 40 NJ 210 NJ
+levelinfo -pg 1 0 30 1050
+levelinfo -hier hardware 40 220 590 890 1040
